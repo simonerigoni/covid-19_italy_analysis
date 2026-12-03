@@ -46,8 +46,6 @@ From there using Excel we have build a model
 
 Deceased prediction is marked in orange while the current data are in blue
 
-Results are better explained in this [blog post](https://medium.com/@simone-rigoni01/analyse-covid-19-spreading-in-italy-with-microsoft-excel-and-power-bi-a4ac70cb4d11)
-
 ## List of activities
 
 In the [TODO.md](TODO.md) file you can find the list of tasks and ongoing activities.
