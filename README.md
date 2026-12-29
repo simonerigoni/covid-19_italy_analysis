@@ -8,7 +8,10 @@ The goal is to get some insights about the spreading of the [COVID-19](https://e
 
 ## Software and Libraries
 
-To gather, model and visualize data I have used [Microsoft Power BI](https://powerbi.microsoft.com/en-us/) while for the prediction part I have used [Microsoft Excel](https://products.office.com/en/excel).
+This project uses the following software:
+
+- [Microsoft Power BI](https://powerbi.microsoft.com/en-us/): to gather, model and visualize data
+- [Microsoft Excel](https://products.office.com/en/excel): for the prediction part
 
 ## Data
 
