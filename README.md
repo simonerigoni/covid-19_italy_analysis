@@ -1,6 +1,6 @@
 # Italy COVID-19 data analysis
 
-[![License](https://img.shields.io/github/license/simonerigoni/covid-19_italy_analysis)](LICENSE.md)
+[![License](https://img.shields.io/github/license/simonerigoni/covid-19_italy_analysis)](LICENSE.md) [![Renovate](https://img.shields.io/badge/renovate-enabled-brightgreen?logo=renovatebot)](https://renovatebot.com)
 
 ## Introduction
 
